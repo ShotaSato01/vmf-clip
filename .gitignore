@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.env/
+logs/*
+!logs/.gitkeep
+outputs/*
+!outputs/.gitkeep
+data/*
+!data/README.md
+!data/wit_pool_metadata.tsv
+results/_bivlc_backup_*/
+wandb/
+*.log
+.cache/
+results/calibration/

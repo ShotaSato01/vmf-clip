@@ -1,0 +1,39 @@
+diff --git a/src/prolip/model_configs/ViT-B-32-ProLIP.json b/src/prolip/model_configs/ViT-B-32-ProLIP.json
+new file mode 100644
+index 0000000..36b80fd
+--- /dev/null
++++ b/src/prolip/model_configs/ViT-B-32-ProLIP.json
+@@ -0,0 +1,32 @@
++{
++    "embed_dim": 512,
++    "init_logit_bias": -10,
++    "vision_cfg": {
++        "image_size": 224,
++        "layers": 12,
++        "width": 768,
++        "patch_size": 32,
++        "embed_unc": true,
++        "init_unc_bias": -10
++    },
++    "text_cfg": {
++        "context_length": 64,
++        "vocab_size": 32100,
++        "width": 512,
++        "heads": 8,
++        "layers": 12,
++        "no_causal_mask": true,
++        "proj_bias": true,
++        "pool_type": "last",
++        "embed_cls": true,
++        "embed_unc": true,
++        "norm_kwargs": {
++            "eps": 1e-06
++        },
++        "init_unc_bias": -10,
++        "hf_tokenizer_name": "timm/ViT-B-16-SigLIP",
++        "tokenizer_kwargs": {
++            "clean": "canonicalize"
++        }
++    }
++}
+\ No newline at end of file
